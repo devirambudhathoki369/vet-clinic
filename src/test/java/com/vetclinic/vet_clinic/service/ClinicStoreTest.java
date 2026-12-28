@@ -2,11 +2,14 @@ package com.vetclinic.vet_clinic.service;
 
 import com.vetclinic.vet_clinic.exception.NotFoundException;
 import com.vetclinic.vet_clinic.model.Owner;
+import com.vetclinic.vet_clinic.model.Appointment;
+import com.vetclinic.vet_clinic.model.AppointmentStatus;
 import com.vetclinic.vet_clinic.model.Pet;
 import com.vetclinic.vet_clinic.model.Vet;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -42,5 +45,16 @@ class ClinicStoreTest {
 
         assertEquals(pet, store.getPet(1L));
         assertEquals(vet, store.getVet(1L));
+    }
+
+    @Test
+    void storesAppointments() {
+        ClinicStore store = new ClinicStore();
+        Appointment appointment = new Appointment(1L, 2L, 3L,
+                LocalDateTime.of(2027, 3, 1, 10, 0), false, AppointmentStatus.BOOKED);
+
+        store.saveAppointment(appointment);
+
+        assertEquals(appointment, store.getAppointment(1L));
     }
 }
