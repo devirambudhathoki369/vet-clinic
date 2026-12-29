@@ -6,3 +6,5 @@
 | 2026-12-31 | Claude Opus 5.6 (Claude Code) | Boilerplate | Help creating Owner | Fields, constructor, getters and setters | TODO | b29bb61 |
 | 2026-12-31 | Claude Opus 5.6 (Claude Code) | Debugging | Fix the build and the missing name check | Java version changed to 21 in `pom.xml`, name check in `Owner`, this file, date correction in `DEVLOG.md` | Name check reverted in ffe71ef so I can write my own | 1320b3e, e3527f5 |
 | 2026-12-31 | Claude Opus 5.6 (Claude Code) | Test scaffolding | Add more files | 3 test methods in `OwnerTest` | Reverted in ffe71ef so I can write my own | e3527f5 |
+| 2027-01-01 | Claude Opus 5.6 (Claude Code) | Debugging | Restore the name check and tests, go back to Java 25 | Name check in `Owner` and 3 tests in `OwnerTest` restored from e3527f5 (AI-generated; 4cb489d has no [AI] tag), Java version changed to 25 in `pom.xml` | TODO | 4cb489d, 1209fc0 |
+| 2027-01-01 | Claude Opus 5.6 (Claude Code) | Documentation | Add other required files | `README.md` outline, new rows in this file, date correction in `DEVLOG.md` | TODO | TODO |
