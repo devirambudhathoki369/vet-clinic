@@ -10,6 +10,9 @@ public class Pet {
     private LocalDate dateOfBirth;
     private Long ownerId;
 
+    public Pet() {
+    }
+
     public Pet(Long id, String name, String species, LocalDate dateOfBirth, Long ownerId) {
         this.id = id;
         setName(name);

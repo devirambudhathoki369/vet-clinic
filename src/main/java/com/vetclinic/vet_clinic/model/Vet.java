@@ -6,6 +6,9 @@ public class Vet {
     private String name;
     private String specialisation;
 
+    public Vet() {
+    }
+
     public Vet(Long id, String name, String specialisation) {
         this.id = id;
         setName(name);

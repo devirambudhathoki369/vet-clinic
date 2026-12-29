@@ -11,6 +11,9 @@ public class Appointment {
     private boolean emergency;
     private AppointmentStatus status;
 
+    public Appointment() {
+    }
+
     public Appointment(Long id, Long petId, Long vetId, LocalDateTime dateTime,
                        boolean emergency, AppointmentStatus status) {
         this.id = id;

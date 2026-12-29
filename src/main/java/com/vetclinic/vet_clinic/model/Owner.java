@@ -7,6 +7,9 @@ public class Owner {
     private String phone;
     private String email;
 
+    public Owner() {
+    }
+
     public Owner(Long id, String name, String phone, String email) {
         this.id = id;
         setName(name);

@@ -1,0 +1,38 @@
+package com.vetclinic.vet_clinic.controller;
+
+import com.vetclinic.vet_clinic.model.Vet;
+import com.vetclinic.vet_clinic.service.ClinicStore;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/vets")
+public class VetController {
+
+    private final ClinicStore clinicStore;
+
+    public VetController(ClinicStore clinicStore) {
+        this.clinicStore = clinicStore;
+    }
+
+    @GetMapping
+    public List<Vet> getVets() {
+        return clinicStore.getVets();
+    }
+
+    @GetMapping("/{id}")
+    public Vet getVet(@PathVariable Long id) {
+        return clinicStore.getVet(id);
+    }
+
+    @PostMapping
+    public Vet addVet(@RequestBody Vet vet) {
+        return clinicStore.saveVet(vet);
+    }
+}
