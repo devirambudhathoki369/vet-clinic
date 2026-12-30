@@ -15,4 +15,10 @@ public class ApiExceptionHandler {
     public Map<String, String> notFound(NotFoundException exception) {
         return Map.of("error", exception.getMessage());
     }
+
+    @ExceptionHandler(BadRequestException.class)
+    @ResponseStatus(HttpStatus.BAD_REQUEST)
+    public Map<String, String> badRequest(BadRequestException exception) {
+        return Map.of("error", exception.getMessage());
+    }
 }
