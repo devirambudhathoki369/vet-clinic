@@ -21,4 +21,10 @@ public class ApiExceptionHandler {
     public Map<String, String> badRequest(BadRequestException exception) {
         return Map.of("error", exception.getMessage());
     }
+
+    @ExceptionHandler(ConflictException.class)
+    @ResponseStatus(HttpStatus.CONFLICT)
+    public Map<String, String> conflict(ConflictException exception) {
+        return Map.of("error", exception.getMessage());
+    }
 }
