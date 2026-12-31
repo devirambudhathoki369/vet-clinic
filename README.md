@@ -54,7 +54,9 @@ The first version uses in-memory storage. Data is cleared when the application r
 
 ## Business rule values
 
-None yet. List each value set in `application.properties` here.
+The application uses these values in the first API slice.
 
 | Property | Value | Used for |
 | -------- | ----- | -------- |
+| `server.port` | `8088` | Application HTTP port |
+| `spring.application.name` | `vet-clinic` | Spring application name |
