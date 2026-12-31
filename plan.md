@@ -7,4 +7,4 @@
 - [ ] Check that a pet belongs to an existing owner.
 - [ ] Add the emergency appointment displacement rule.
 - [ ] Add the personal F9 extension.
-- [ ] Add endpoint tests and finish the README.
+- [x] Add endpoint tests and finish the README.

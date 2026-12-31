@@ -29,6 +29,8 @@ The application starts on port 8088. Swagger UI: http://localhost:8088/swagger-u
 
 The first version uses in-memory storage. Data is cleared when the application restarts.
 
+Missing records return HTTP 404 with a small JSON object containing an `error` message.
+
 | Method | Path | Description | Requirement |
 | ------ | ---- | ----------- | ----------- |
 | GET | `/owners` | List owners | Owner management |
