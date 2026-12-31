@@ -27,6 +27,9 @@ public class Owner {
     }
 
     public final void setName(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Owner name cannot be empty");
+        }
         this.name = name;
     }
 
