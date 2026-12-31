@@ -52,6 +52,18 @@ The first version uses in-memory storage. Data is cleared when the application r
 | PUT | `/appointments/{id}` | Update an appointment | Appointment management |
 | DELETE | `/appointments/{id}` | Delete an appointment | Appointment management |
 
+## Example request
+
+```json
+POST /owners
+{
+  "id": 1,
+  "name": "Sita",
+  "phone": "9800000000",
+  "email": "sita@example.com"
+}
+```
+
 ## Business rule values
 
 The application uses these values in the first API slice.
