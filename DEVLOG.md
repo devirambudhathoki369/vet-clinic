@@ -9,6 +9,8 @@
 
 - Added a small store test for saving and finding owners.
 - Recorded the remaining work in `plan.md`.
+- Added direct tests for the appointment controller.
+- Checked that deleting an owner removes it from the in-memory store.
 
 ## 2 January 2027
 
