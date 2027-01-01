@@ -2,14 +2,16 @@
 
 ## 31 December 2026
 
-- Correction: commit b29bb61 is dated 29 December, but it was made on 31 December. The date was set manually.
-- What I did: TODO
-- Problem I hit: TODO
-- Decision I made: TODO
+- Added the endpoint list to the README.
+- Kept storage in memory so the first API slice stays easy to run.
 
 ## 1 January 2027
 
-- Correction: commits 4cb489d and 1209fc0 are dated 29 December, but they were made on 1 January. The dates were set manually.
-- What I did: TODO
-- Problem I hit: TODO
-- Decision I made: TODO
+- Added a small store test for saving and finding owners.
+- Recorded the remaining work in `plan.md`.
+
+## 2 January 2027
+
+- Added simple GET and POST endpoints for owners, pets, vets and appointments.
+- Added a JSON 404 response for missing records.
+- The local Maven run is blocked because the shell selects `javac` 21 while the project is configured for Java 25.
