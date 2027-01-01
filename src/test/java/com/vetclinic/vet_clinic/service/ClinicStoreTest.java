@@ -57,4 +57,14 @@ class ClinicStoreTest {
 
         assertEquals(appointment, store.getAppointment(1L));
     }
+
+    @Test
+    void deletesAnExistingOwner() {
+        ClinicStore store = new ClinicStore();
+        store.saveOwner(new Owner(1L, "Sita", "9800000000", "sita@example.com"));
+
+        store.deleteOwner(1L);
+
+        assertThrows(NotFoundException.class, () -> store.getOwner(1L));
+    }
 }
