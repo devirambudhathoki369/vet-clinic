@@ -25,6 +25,8 @@ The application starts on port 8088. Swagger UI: http://localhost:8088/swagger-u
 ./mvnw clean test
 ```
 
+The project is set to Java 25. Make sure `JAVA_HOME` points to a full JDK before running Maven.
+
 ## Endpoints
 
 The first version uses in-memory storage. Data is cleared when the application restarts.
