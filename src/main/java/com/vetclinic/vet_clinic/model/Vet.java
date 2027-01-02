@@ -25,6 +25,9 @@ public class Vet {
     }
 
     public final void setName(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Vet name cannot be empty");
+        }
         this.name = name;
     }
 
@@ -33,6 +36,9 @@ public class Vet {
     }
 
     public final void setSpecialisation(String specialisation) {
+        if (specialisation == null || specialisation.isBlank()) {
+            throw new IllegalArgumentException("Vet specialisation cannot be empty");
+        }
         this.specialisation = specialisation;
     }
 }
