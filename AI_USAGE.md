@@ -11,3 +11,5 @@
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate | Continue the project, finish Vet | Constructor, getters and setters in `Vet` (no validation) | TODO | 1134d78 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Planning and debugging | Complete the project | Work order, explanation of Variant A, cause of the Java 25 build error (no `javac` installed), `.gitignore` fix | TODO | ccb7203 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate and test scaffolding | Do the Vet checks and tests for me | Null and blank checks in `Vet`, 3 test methods in `VetTest` | TODO | b56a32a |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Test scaffolding | Continue other things | 4 test methods in `PetTest` | TODO | aba0597 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Documentation | Continue other things | Variant line in `README.md` | TODO | ab66a68 |
