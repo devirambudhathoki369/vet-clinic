@@ -5,6 +5,8 @@ import com.vetclinic.vet_clinic.service.ClinicStore;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -34,5 +36,16 @@ public class VetController {
     @PostMapping
     public Vet addVet(@RequestBody Vet vet) {
         return clinicStore.saveVet(vet);
+    }
+
+    @PutMapping("/{id}")
+    public Vet updateVet(@PathVariable Long id, @RequestBody Vet vet) {
+        vet.setId(id);
+        return clinicStore.saveVet(vet);
+    }
+
+    @DeleteMapping("/{id}")
+    public void deleteVet(@PathVariable Long id) {
+        clinicStore.deleteVet(id);
     }
 }

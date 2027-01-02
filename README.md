@@ -34,15 +34,23 @@ The first version uses in-memory storage. Data is cleared when the application r
 | GET | `/owners` | List owners | Owner management |
 | GET | `/owners/{id}` | Find an owner | Owner management |
 | POST | `/owners` | Add an owner | Owner management |
+| PUT | `/owners/{id}` | Update an owner | Owner management |
+| DELETE | `/owners/{id}` | Delete an owner | Owner management |
 | GET | `/pets` | List pets | Pet management |
 | GET | `/pets/{id}` | Find a pet | Pet management |
 | POST | `/pets` | Add a pet | Pet management |
+| PUT | `/pets/{id}` | Update a pet | Pet management |
+| DELETE | `/pets/{id}` | Delete a pet | Pet management |
 | GET | `/vets` | List vets | Vet management |
 | GET | `/vets/{id}` | Find a vet | Vet management |
 | POST | `/vets` | Add a vet | Vet management |
+| PUT | `/vets/{id}` | Update a vet | Vet management |
+| DELETE | `/vets/{id}` | Delete a vet | Vet management |
 | GET | `/appointments` | List appointments | Appointment management |
 | GET | `/appointments/{id}` | Find an appointment | Appointment management |
 | POST | `/appointments` | Add an appointment | Appointment management |
+| PUT | `/appointments/{id}` | Update an appointment | Appointment management |
+| DELETE | `/appointments/{id}` | Delete an appointment | Appointment management |
 
 ## Business rule values
 

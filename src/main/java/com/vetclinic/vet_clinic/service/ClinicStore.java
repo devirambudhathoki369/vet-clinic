@@ -37,6 +37,11 @@ public class ClinicStore {
         return owner;
     }
 
+    public void deleteOwner(Long id) {
+        getOwner(id);
+        owners.remove(id);
+    }
+
     public List<Pet> getPets() {
         return new ArrayList<>(pets.values());
     }
@@ -52,6 +57,11 @@ public class ClinicStore {
     public Pet savePet(Pet pet) {
         pets.put(pet.getId(), pet);
         return pet;
+    }
+
+    public void deletePet(Long id) {
+        getPet(id);
+        pets.remove(id);
     }
 
     public List<Vet> getVets() {
@@ -71,6 +81,11 @@ public class ClinicStore {
         return vet;
     }
 
+    public void deleteVet(Long id) {
+        getVet(id);
+        vets.remove(id);
+    }
+
     public List<Appointment> getAppointments() {
         return new ArrayList<>(appointments.values());
     }
@@ -86,5 +101,10 @@ public class ClinicStore {
     public Appointment saveAppointment(Appointment appointment) {
         appointments.put(appointment.getId(), appointment);
         return appointment;
+    }
+
+    public void deleteAppointment(Long id) {
+        getAppointment(id);
+        appointments.remove(id);
     }
 }
