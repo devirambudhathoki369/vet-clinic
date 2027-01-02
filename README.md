@@ -30,11 +30,11 @@ The application starts on port 8088. Swagger UI: http://localhost:8088/swagger-u
 None yet. Add each endpoint here when it is implemented.
 
 | Method | Path | Description | Requirement |
-|---|---|---|---|
+| ------ | ---- | ----------- | ----------- |
 
 ## Business rule values
 
 None yet. List each value set in `application.properties` here.
 
 | Property | Value | Used for |
-|---|---|---|
+| -------- | ----- | -------- |
