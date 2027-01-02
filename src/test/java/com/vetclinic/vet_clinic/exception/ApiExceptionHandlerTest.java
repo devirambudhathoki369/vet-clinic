@@ -22,4 +22,10 @@ class ApiExceptionHandlerTest {
     void returnsTheConflictMessage() {
         assertEquals("Time is already booked", handler.conflict(new ConflictException("Time is already booked")).get("error"));
     }
+
+    @Test
+    void returnsTheInvalidValueMessage() {
+        assertEquals("Owner name cannot be empty",
+                handler.invalidValue(new IllegalArgumentException("Owner name cannot be empty")).get("error"));
+    }
 }
