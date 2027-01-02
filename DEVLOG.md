@@ -17,3 +17,5 @@
 - Added simple GET and POST endpoints for owners, pets, vets and appointments.
 - Added a JSON 404 response for missing records.
 - The local Maven run is blocked because the shell selects `javac` 21 while the project is configured for Java 25.
+- Added update and delete support for all four resources.
+- Added tests for missing records during delete.
