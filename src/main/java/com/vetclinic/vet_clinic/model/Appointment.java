@@ -37,6 +37,9 @@ public class Appointment {
     }
 
     public final void setPetId(Long petId) {
+        if (petId == null) {
+            throw new IllegalArgumentException("Pet ID is required");
+        }
         this.petId = petId;
     }
 
@@ -45,6 +48,9 @@ public class Appointment {
     }
 
     public final void setVetId(Long vetId) {
+        if (vetId == null) {
+            throw new IllegalArgumentException("Vet ID is required");
+        }
         this.vetId = vetId;
     }
 
@@ -53,6 +59,9 @@ public class Appointment {
     }
 
     public final void setDateTime(LocalDateTime dateTime) {
+        if (dateTime == null) {
+            throw new IllegalArgumentException("Date and time is required");
+        }
         this.dateTime = dateTime;
     }
 
@@ -69,6 +78,9 @@ public class Appointment {
     }
 
     public final void setStatus(AppointmentStatus status) {
+        if (status == null) {
+            throw new IllegalArgumentException("Status is required");
+        }
         this.status = status;
     }
 }
