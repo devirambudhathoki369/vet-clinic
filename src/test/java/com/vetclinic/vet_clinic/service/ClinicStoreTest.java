@@ -76,4 +76,24 @@ class ClinicStoreTest {
         assertThrows(NotFoundException.class, () -> store.deleteVet(1L));
         assertThrows(NotFoundException.class, () -> store.deleteAppointment(1L));
     }
+
+    @Test
+    void givesEachNewOwnerItsOwnId() {
+        ClinicStore store = new ClinicStore();
+
+        store.saveOwner(new Owner(null, "Sita", "9800000000", "sita@example.com"));
+        store.saveOwner(new Owner(null, "Mina", "9811111111", "mina@example.com"));
+
+        assertEquals("Sita", store.getOwner(1L).getName());
+        assertEquals("Mina", store.getOwner(2L).getName());
+    }
+
+    @Test
+    void updateRejectsAMissingOwner() {
+        ClinicStore store = new ClinicStore();
+        Owner owner = new Owner(null, "Sita", "9800000000", "sita@example.com");
+
+        assertThrows(NotFoundException.class, () -> store.updateOwner(77L, owner));
+        assertEquals(0, store.getOwners().size());
+    }
 }

@@ -20,6 +20,11 @@ public class ClinicStore {
     private final Map<Long, Vet> vets = new LinkedHashMap<>();
     private final Map<Long, Appointment> appointments = new LinkedHashMap<>();
 
+    private long nextOwnerId = 1;
+    private long nextPetId = 1;
+    private long nextVetId = 1;
+    private long nextAppointmentId = 1;
+
     public List<Owner> getOwners() {
         return new ArrayList<>(owners.values());
     }
@@ -33,7 +38,15 @@ public class ClinicStore {
     }
 
     public Owner saveOwner(Owner owner) {
+        owner.setId(nextOwnerId++);
         owners.put(owner.getId(), owner);
+        return owner;
+    }
+
+    public Owner updateOwner(Long id, Owner owner) {
+        getOwner(id);
+        owner.setId(id);
+        owners.put(id, owner);
         return owner;
     }
 
@@ -55,7 +68,15 @@ public class ClinicStore {
     }
 
     public Pet savePet(Pet pet) {
+        pet.setId(nextPetId++);
         pets.put(pet.getId(), pet);
+        return pet;
+    }
+
+    public Pet updatePet(Long id, Pet pet) {
+        getPet(id);
+        pet.setId(id);
+        pets.put(id, pet);
         return pet;
     }
 
@@ -77,7 +98,15 @@ public class ClinicStore {
     }
 
     public Vet saveVet(Vet vet) {
+        vet.setId(nextVetId++);
         vets.put(vet.getId(), vet);
+        return vet;
+    }
+
+    public Vet updateVet(Long id, Vet vet) {
+        getVet(id);
+        vet.setId(id);
+        vets.put(id, vet);
         return vet;
     }
 
@@ -99,7 +128,15 @@ public class ClinicStore {
     }
 
     public Appointment saveAppointment(Appointment appointment) {
+        appointment.setId(nextAppointmentId++);
         appointments.put(appointment.getId(), appointment);
+        return appointment;
+    }
+
+    public Appointment updateAppointment(Long id, Appointment appointment) {
+        getAppointment(id);
+        appointment.setId(id);
+        appointments.put(id, appointment);
         return appointment;
     }
 

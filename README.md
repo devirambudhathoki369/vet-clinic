@@ -58,10 +58,11 @@ Missing records return HTTP 404 with a small JSON object containing an `error` m
 
 ## Example request
 
+The application sets the ID, so a new record does not need one.
+
 ```json
 POST /owners
 {
-  "id": 1,
   "name": "Sita",
   "phone": "9800000000",
   "email": "sita@example.com"
