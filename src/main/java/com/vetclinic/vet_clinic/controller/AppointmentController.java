@@ -2,6 +2,7 @@ package com.vetclinic.vet_clinic.controller;
 
 import com.vetclinic.vet_clinic.model.Appointment;
 import com.vetclinic.vet_clinic.service.ClinicStore;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -25,27 +26,32 @@ public class AppointmentController {
         this.clinicStore = clinicStore;
     }
 
+    @Operation(summary = "List all appointments")
     @GetMapping
     public List<Appointment> getAppointments() {
         return clinicStore.getAppointments();
     }
 
+    @Operation(summary = "Get an appointment by ID")
     @GetMapping("/{id}")
     public Appointment getAppointment(@PathVariable Long id) {
         return clinicStore.getAppointment(id);
     }
 
+    @Operation(summary = "Create an appointment")
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public Appointment addAppointment(@RequestBody Appointment appointment) {
         return clinicStore.saveAppointment(appointment);
     }
 
+    @Operation(summary = "Update an appointment")
     @PutMapping("/{id}")
     public Appointment updateAppointment(@PathVariable Long id, @RequestBody Appointment appointment) {
         return clinicStore.updateAppointment(id, appointment);
     }
 
+    @Operation(summary = "Delete an appointment")
     @DeleteMapping("/{id}")
     public void deleteAppointment(@PathVariable Long id) {
         clinicStore.deleteAppointment(id);
