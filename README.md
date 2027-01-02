@@ -3,7 +3,7 @@
 Spring Boot REST API for a veterinary clinic (5COSC019W coursework).
 
 - **Domain:** 1, Veterinary Clinic
-- **Variant:** TODO (A, B or C, from the second-to-last digit of the student ID)
+- **Variant:** A, emergency appointments displace routine ones
 - **Personal extension (F9):** TODO
 
 ## Requirements
