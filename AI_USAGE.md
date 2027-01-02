@@ -10,3 +10,4 @@
 | 2027-01-01 | Claude Opus 5.6 (Claude Code) | Documentation | Add other required files | `README.md` outline, new rows in this file, date correction in `DEVLOG.md` | TODO | TODO |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate | Continue the project, finish Vet | Constructor, getters and setters in `Vet` (no validation) | TODO | 1134d78 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Planning and debugging | Complete the project | Work order, explanation of Variant A, cause of the Java 25 build error (no `javac` installed), `.gitignore` fix | TODO | ccb7203 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate and test scaffolding | Do the Vet checks and tests for me | Null and blank checks in `Vet`, 3 test methods in `VetTest` | TODO | b56a32a |
