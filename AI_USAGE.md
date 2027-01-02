@@ -13,3 +13,6 @@
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate and test scaffolding | Do the Vet checks and tests for me | Null and blank checks in `Vet`, 3 test methods in `VetTest` | TODO | b56a32a |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Test scaffolding | Continue other things | 4 test methods in `PetTest` | TODO | aba0597 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Documentation | Continue other things | Variant line in `README.md` | TODO | ab66a68 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate and test scaffolding | Do whatever is allowed | `AppointmentStatus`, fields, constructor, getters and setters in `Appointment` (no validation), 1 test method | TODO | 0cfef70 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate | Do whatever is allowed | 3 exception classes (no handler) | TODO | a58ce58 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Suggesting test cases | Do whatever is allowed | Checklist of work, test cases and video steps, kept outside the repository | TODO | n/a |
