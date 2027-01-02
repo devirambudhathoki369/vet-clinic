@@ -67,4 +67,13 @@ class ClinicStoreTest {
 
         assertThrows(NotFoundException.class, () -> store.getOwner(1L));
     }
+
+    @Test
+    void deleteMethodsRejectMissingRecords() {
+        ClinicStore store = new ClinicStore();
+
+        assertThrows(NotFoundException.class, () -> store.deletePet(1L));
+        assertThrows(NotFoundException.class, () -> store.deleteVet(1L));
+        assertThrows(NotFoundException.class, () -> store.deleteAppointment(1L));
+    }
 }
