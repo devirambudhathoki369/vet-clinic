@@ -1,5 +1,7 @@
 # AI usage
 
+Commit hashes up to fd03955 refer to the `original-history` branch, because the history of `main` was rewritten on 2 January 2027.
+
 | Date | Tool and version | Purpose | Prompt (summary) | What was generated | What you changed and why | Commit hash |
 |---|---|---|---|---|---|---|
 | 2026-12-31 | Claude Opus 5.6 (Claude Code) | Planning | Explain the spec and what to do first | Work plan, `.gitignore` entry for course notes | TODO | 9c5c849 |
@@ -16,3 +18,5 @@
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate and test scaffolding | Do whatever is allowed | `AppointmentStatus`, fields, constructor, getters and setters in `Appointment` (no validation), 1 test method | TODO | 0cfef70 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Boilerplate | Do whatever is allowed | 3 exception classes (no handler) | TODO | a58ce58 |
 | 2027-01-02 | Claude Opus 5.6 (Claude Code) | Suggesting test cases | Do whatever is allowed | Checklist of work, test cases and video steps, kept outside the repository | TODO | n/a |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Debugging | Review the project and fix the issues found | Null checks in `Appointment`, generated IDs, 201 on create, 404 when updating a missing record, owner check for pets, messages for invalid values, 6 test methods | TODO | 8644d6f, 6af78c7, 314d4f2, cd15d15 |
+| 2027-01-02 | Claude Opus 5.6 (Claude Code) | Documentation | Fix the issues found in the history | Corrections in `DEVLOG.md`, note at the top of this file | TODO | This commit |
