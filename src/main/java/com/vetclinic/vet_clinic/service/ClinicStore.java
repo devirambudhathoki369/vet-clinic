@@ -68,6 +68,7 @@ public class ClinicStore {
     }
 
     public Pet savePet(Pet pet) {
+        getOwner(pet.getOwnerId());
         pet.setId(nextPetId++);
         pets.put(pet.getId(), pet);
         return pet;
@@ -75,6 +76,7 @@ public class ClinicStore {
 
     public Pet updatePet(Long id, Pet pet) {
         getPet(id);
+        getOwner(pet.getOwnerId());
         pet.setId(id);
         pets.put(id, pet);
         return pet;

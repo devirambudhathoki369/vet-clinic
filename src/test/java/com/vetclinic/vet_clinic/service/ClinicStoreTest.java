@@ -37,7 +37,8 @@ class ClinicStoreTest {
     @Test
     void storesPetsAndVetsSeparately() {
         ClinicStore store = new ClinicStore();
-        Pet pet = new Pet(1L, "Bruno", "Dog", LocalDate.of(2020, 5, 1), 2L);
+        store.saveOwner(new Owner(null, "Sita", "9800000000", "sita@example.com"));
+        Pet pet = new Pet(1L, "Bruno", "Dog", LocalDate.of(2020, 5, 1), 1L);
         Vet vet = new Vet(1L, "Dr Rai", "Surgery");
 
         store.savePet(pet);
@@ -95,5 +96,14 @@ class ClinicStoreTest {
 
         assertThrows(NotFoundException.class, () -> store.updateOwner(77L, owner));
         assertEquals(0, store.getOwners().size());
+    }
+
+    @Test
+    void rejectsAPetWhoseOwnerDoesNotExist() {
+        ClinicStore store = new ClinicStore();
+        Pet pet = new Pet(null, "Bruno", "Dog", LocalDate.of(2020, 5, 1), 999L);
+
+        assertThrows(NotFoundException.class, () -> store.savePet(pet));
+        assertEquals(0, store.getPets().size());
     }
 }
